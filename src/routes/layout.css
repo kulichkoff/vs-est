@@ -1,2 +1,11 @@
 @import 'tailwindcss';
 @plugin '@tailwindcss/forms';
+
+:root {
+	@apply bg-white text-black dark:bg-stone-900 dark:text-white;
+}
+
+@theme {
+	--color-primary: #000;
+	--color-primary-dark: #fff;
+}
